@@ -214,8 +214,8 @@ catalogs:
       specifier: 19.2.3
       version: 19.2.3
     '@types/semver':
-      specifier: ^7.5.8
-      version: 7.7.1
+      specifier: ^7.8.0
+      version: 7.8.0
     astro:
       specifier: ^7.0.0
       version: 7.0.0
@@ -247,8 +247,8 @@ catalogs:
       specifier: 19.2.4
       version: 19.2.4
     semver:
-      specifier: ^7.6.3
-      version: 7.7.4
+      specifier: ^7.8.5
+      version: 7.8.5
     tsdown:
       specifier: 0.20.3
       version: 0.20.3
@@ -311,7 +311,7 @@ importers:
         version: 7.0.0-dev.20260421.2
       emdash:
         specifier: workspace:*
-        version: link:packages/core
+        version: 'link:'
       knip:
         specifier: ^5.84.1
         version: 5.84.1(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.10.13)(typescript@6.0.0-beta)
@@ -447,7 +447,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.10.13)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -484,7 +484,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -539,7 +539,7 @@ importers:
         version: 12.8.0
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -570,7 +570,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.10.13)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       pg:
         specifier: ^8.0.0
         version: 8.18.0
@@ -607,7 +607,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.10.13)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -662,7 +662,7 @@ importers:
         version: 12.8.0
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -732,7 +732,7 @@ importers:
         version: 12.8.0
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -762,7 +762,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -799,7 +799,7 @@ importers:
         version: 12.8.0
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       kysely:
         specifier: ^0.29.0
         version: 0.29.2
@@ -854,7 +854,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -897,7 +897,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -949,7 +949,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -992,7 +992,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -1424,7 +1424,7 @@ importers:
         version: 6.1.3(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(lightningcss@1.32.0)(rollup@4.55.2)(tsx@4.21.0)(typescript@6.0.0-beta)(yaml@2.9.0)
       emdash:
         specifier: workspace:>=0.15.0
-        version: link:../core
+        version: link:../..
       kysely:
         specifier: 'catalog:'
         version: 0.29.2
@@ -1550,7 +1550,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../core
+        version: link:../..
       jose:
         specifier: ^6.1.3
         version: 6.1.3
@@ -2015,7 +2015,7 @@ importers:
         version: 2.1.10(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       emdash:
         specifier: workspace:>=0.9.0
-        version: link:../../core
+        version: link:../../..
       react:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.4
@@ -2037,7 +2037,7 @@ importers:
         version: 2.1.10(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       emdash:
         specifier: workspace:>=0.15.0
-        version: link:../../core
+        version: link:../../..
       react:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.4
@@ -2046,7 +2046,7 @@ importers:
     dependencies:
       emdash:
         specifier: workspace:>=0.15.0
-        version: link:../../core
+        version: link:../../..
     devDependencies:
       '@emdash-cms/plugin-cli':
         specifier: workspace:*
@@ -2068,7 +2068,7 @@ importers:
     dependencies:
       emdash:
         specifier: workspace:>=0.15.0
-        version: link:../../core
+        version: link:../../..
     devDependencies:
       '@emdash-cms/plugin-cli':
         specifier: workspace:*
@@ -2084,7 +2084,7 @@ importers:
     dependencies:
       emdash:
         specifier: workspace:>=0.9.0
-        version: link:../../core
+        version: link:../../..
       react:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.4
@@ -2106,7 +2106,7 @@ importers:
         version: 0.12.0(astro@7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0))
       emdash:
         specifier: workspace:>=0.15.0
-        version: link:../../core
+        version: link:../../..
 
   packages/plugins/field-kit:
     dependencies:
@@ -2118,7 +2118,7 @@ importers:
         version: 2.1.10(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       emdash:
         specifier: workspace:>=0.9.0
-        version: link:../../core
+        version: link:../../..
     devDependencies:
       '@testing-library/react':
         specifier: ^16.3.0
@@ -2158,7 +2158,7 @@ importers:
         version: 6.0.0-beta.20(@types/node@25.9.1)(aws4fetch@1.0.20)(jiti@2.7.0)(lightningcss@1.32.0)(rollup@4.55.2)(tsx@4.21.0)(typescript@6.0.0-beta)(yaml@2.9.0)
       emdash:
         specifier: workspace:>=0.11.0
-        version: link:../../core
+        version: link:../../..
       react:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.4
@@ -2174,7 +2174,7 @@ importers:
     dependencies:
       emdash:
         specifier: workspace:*
-        version: link:../../core
+        version: link:../../..
     devDependencies:
       '@emdash-cms/plugin-cli':
         specifier: workspace:*
@@ -2190,7 +2190,7 @@ importers:
     dependencies:
       emdash:
         specifier: workspace:*
-        version: link:../../core
+        version: link:../../..
       zod:
         specifier: 'catalog:'
         version: 4.4.1
@@ -2199,7 +2199,7 @@ importers:
     dependencies:
       emdash:
         specifier: workspace:*
-        version: link:../../core
+        version: link:../../..
     devDependencies:
       '@emdash-cms/plugin-cli':
         specifier: workspace:*
@@ -2215,7 +2215,7 @@ importers:
     dependencies:
       emdash:
         specifier: workspace:>=0.15.0
-        version: link:../../core
+        version: link:../../..
     devDependencies:
       '@emdash-cms/plugin-cli':
         specifier: workspace:*
@@ -2250,13 +2250,13 @@ importers:
         version: 24.10.13
       '@types/semver':
         specifier: 'catalog:'
-        version: 7.7.1
+        version: 7.8.0
       publint:
         specifier: 'catalog:'
         version: 0.3.17
       semver:
         specifier: 'catalog:'
-        version: 7.7.4
+        version: 7.8.5
       tsdown:
         specifier: 'catalog:'
         version: 0.20.3(@arethetypeswrong/core@0.18.2)(@typescript/native-preview@7.0.0-dev.20260421.2)(oxc-resolver@11.16.4(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0))(publint@0.3.17)(typescript@6.0.3)
@@ -2342,7 +2342,7 @@ importers:
     dependencies:
       emdash:
         specifier: workspace:*
-        version: link:../core
+        version: link:../..
       ulidx:
         specifier: ^2.4.1
         version: 2.4.1
@@ -2421,7 +2421,7 @@ importers:
         version: 12.8.0
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -2452,7 +2452,7 @@ importers:
         version: 12.8.0
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -2486,7 +2486,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -2526,7 +2526,7 @@ importers:
         version: 12.8.0
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -2560,7 +2560,7 @@ importers:
         version: 0.0.4(astro@7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -2594,7 +2594,7 @@ importers:
         version: 12.8.0
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -2622,7 +2622,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -2656,7 +2656,7 @@ importers:
         version: 12.8.0
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -2684,7 +2684,7 @@ importers:
         version: 7.0.0(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@26.1.1)(aws4fetch@1.0.20)(jiti@2.7.0)(rollup@4.55.2)(tsx@4.21.0)(yaml@2.9.0)
       emdash:
         specifier: workspace:*
-        version: link:../../packages/core
+        version: link:../..
       react:
         specifier: 'catalog:'
         version: 19.2.4
@@ -5301,18 +5301,23 @@ packages:
 
   '@oslojs/asn1@1.0.0':
     resolution: {integrity: sha512-zw/wn0sj0j0QKbIXfIlnEcTviaCzYOY3V5rAyjR6YtOByFtJiT574+8p9Wlach0lZH9fddD4yb9laEAIl4vXQA==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@oslojs/binary@1.0.0':
     resolution: {integrity: sha512-9RCU6OwXU6p67H4NODbuxv2S3eenuQ4/WFLrsq+K/k682xrznH5EVWA7N4VFk9VYVcbFtKqur5YQQZc0ySGhsQ==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@oslojs/cbor@1.0.0':
     resolution: {integrity: sha512-AY6Lknexs7n2xp8Cgey95c+975VG7XOk4UEdRdNFxHmDDbuf47OC/LAVRsl14DeTLwo8W6xr3HLFwUFmKcndTQ==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@oslojs/crypto@1.0.0':
     resolution: {integrity: sha512-dVz8TkkgYdr3tlwxHd7SCYGxoN7ynwHLA0nei/Aq9C+ERU0BK+U8+/3soEzBUxUNKYBf42351DyJUZ2REla50w==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@oslojs/crypto@1.0.1':
     resolution: {integrity: sha512-7n08G8nWjAr/Yu3vu9zzrd0L9XnrJfpMioQcvCMxBIiF5orECHe5/3J0jmXRVvgfqMm/+4oxlQ+Sq39COYLcNQ==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@oslojs/encoding@0.4.1':
     resolution: {integrity: sha512-hkjo6MuIK/kQR5CrGNdAPZhS01ZCXuWDRJ187zh6qqF2+yMHZpD9fAYpX8q2bOO6Ryhl3XpCT6kUX76N8hhm4Q==}
@@ -5325,9 +5330,11 @@ packages:
 
   '@oslojs/jwt@0.2.0':
     resolution: {integrity: sha512-bLE7BtHrURedCn4Mco3ma9L4Y1GR2SMBuIvjWr7rmQ4/W/4Jy70TIAgZ+0nIlk0xHz1vNP8x8DCns45Sb2XRbg==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@oslojs/webauthn@1.0.0':
     resolution: {integrity: sha512-2ZRpbt3msNURwvjmavzq9vrNlxUnWFBGMYqbC1kO3fYBLskL7r4DiLJT1wbtLoI+hclFwjhl48YhRFBl6RWg1A==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@oxc-project/types@0.112.0':
     resolution: {integrity: sha512-m6RebKHIRsax2iCwVpYW2ErQwa4ywHJrE4sCK3/8JK8ZZAWOKXaRJFl/uP51gaVyyXlaS4+chU1nSCdzYf6QqQ==}
@@ -7590,8 +7597,8 @@ packages:
   '@types/sax@1.2.7':
     resolution: {integrity: sha512-rO73L89PJxeYM3s3pPPjiPgVVcymqU490g0YO5n5By0k2Erzj6tay/4lr1CHAAU4JyOWd1rpQ8bCf6cZfHU96A==}
 
-  '@types/semver@7.7.1':
-    resolution: {integrity: sha512-FmgJfu+MOcQ370SD0ev7EI8TlCAfKYU+B4m5T3yXc1CiRN94g/SZPtsCkk506aUDtlMnFZvasDwHHUcZUEaYuA==}
+  '@types/semver@7.8.0':
+    resolution: {integrity: sha512-1mAINjtQCXXeLkJ9ehXkwOcBpqtLxiVtKhpUf83DdRNdQKV0iXZpaHYqRr7nj+wvxuJzoAmAwXI+sCNMv1CzLQ==}
 
   '@types/trusted-types@2.0.7':
     resolution: {integrity: sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==}
@@ -7954,6 +7961,7 @@ packages:
 
   arctic@3.7.0:
     resolution: {integrity: sha512-ZMQ+f6VazDgUJOd+qNV+H7GohNSYal1mVjm5kEaZfE2Ifb7Ss70w+Q7xpJC87qZDkMZIXYf0pTIYZA0OPasSbw==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   arg@5.0.2:
     resolution: {integrity: sha512-PYjyFOLKQ9y57JvQ6QLo8dAgNqswh8M1RMJYdQduT6xbWSgK36P/Z/v+p888pM69jMMfS8Xd8F6I1kQ/I9HUGg==}
@@ -17760,7 +17768,7 @@ snapshots:
     dependencies:
       '@types/node': 24.10.13
 
-  '@types/semver@7.7.1': {}
+  '@types/semver@7.8.0': {}
 
   '@types/trusted-types@2.0.7':
     optional: true
